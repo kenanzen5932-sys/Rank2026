@@ -1078,3 +1078,8 @@ img[src*="charisma_"] {
   -webkit-text-fill-color: initial !important;
   color: initial !important;
 }
+
+/* Use the worn colour, never the membership flag alone. */
+.user-name-royal_4 { --vip-gradient: linear-gradient(90deg,#ffcb44,#ffb634,#ff963a) }
+.user-name-royal_5 { --vip-gradient: linear-gradient(90deg,#ff215c,#ff1b96,#e326e6,#af58ff,#78c0ff,#51eaff,#84bafa,#e026fb) }
+.user-name-royal_6 { --vip-gradient: linear-gradient(90deg,#ffae20,#ff6742,#ff5899,#ffac89,#ffe3a5,#adffdc,#59f4ff,#ef63e7) }
